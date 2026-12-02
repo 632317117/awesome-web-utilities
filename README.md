@@ -26,6 +26,7 @@ A curated collection of practical web utilities — image enhancement, calculato
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | [TaxedAbroad](https://taxedabroad.com/) | Digital nomad tax calculator — compare taxes across countries. Helps remote workers and expats understand their tax obligations across different jurisdictions. | **Free** |
+| [Receipt Edit Sales Tax](https://receiptedit.com/sales-tax) | Free US sales-tax calculators by state, including a reverse calculator that can add tax to a price or work it back out of a total. No sign-up. | **Free** |
 | [InvoiceFormly](https://invoiceformly.com/en/) | Free invoice generator — create professional, print-ready PDF invoices in seconds. No sign-up, no watermarks, no limits. Free version includes PDF download, invoice history (My Invoices), and guides. Pro adds cloud sync, sender profiles, client book, one-click duplicate, status tracking, and custom templates/fields. | **Freemium** — Free, or $9.90/month for Pro |
 
 ### Trade & Tariff
