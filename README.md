@@ -20,6 +20,7 @@ A curated collection of practical web utilities — image enhancement, calculato
 | [FryCalc](https://frycalc.com/) | Air fryer cooking time database with 50+ tested foods. Includes oven-to-air-fryer conversion tool (reduce temperature by 25°F, reduce time by 20%). Each food page includes precise settings, step-by-step instructions, and pro tips. | **Free** |
 | [ColdPlungeCalc](https://coldplungecalc.com/en/) | Science-backed cold plunge training system. Includes safety risk assessment, personalized immersion time based on water temperature and experience level, guided timer, and a 6-week progression plan toward the research-supported ~11 minutes per week target. References Harvard Health and peer-reviewed studies. | **Free** |
 | [UntrackedTools](https://untrackedtools.com/en/) | Collection of 100+ browser-based utilities covering PDF, image, text, development, and calculators. Everything runs locally in your browser — no registration, no tracking. | **Free** |
+| [Gravel Calculator](https://gravel-calculator-six.vercel.app/) | Gravel quantity calculator for driveways, paths and patios. Area and finished depth into cubic yards, US tons and 0.5 cu ft bags, imperial or metric, with compaction allowance and a french drain page that subtracts pipe displacement. No sign-up. | **Free** |
 
 ### Finance, Tax & Business
 
