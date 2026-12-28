@@ -26,6 +26,7 @@ A curated collection of practical web utilities — image enhancement, calculato
 
 | Tool | Description | Pricing |
 |------|-------------|---------|
+| [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) | Free Etsy fee calculator for sellers: line-by-line listing, transaction, payment and Offsite Ads fees, profit and break-even price. A $100 sale keeps $90.05; a $10 digital download keeps $8.60. No sign-up. | **Free** |
 | [TaxedAbroad](https://taxedabroad.com/) | Digital nomad tax calculator — compare taxes across countries. Helps remote workers and expats understand their tax obligations across different jurisdictions. | **Free** |
 | [InvoiceFormly](https://invoiceformly.com/en/) | Free invoice generator — create professional, print-ready PDF invoices in seconds. No sign-up, no watermarks, no limits. Free version includes PDF download, invoice history (My Invoices), and guides. Pro adds cloud sync, sender profiles, client book, one-click duplicate, status tracking, and custom templates/fields. | **Freemium** — Free, or $9.90/month for Pro |
 
